@@ -60,7 +60,7 @@ def ask_params() -> tuple[float, float]:
 def gamma_correction_pipeline(image_path,
                               c: float = 1.0,
                               gamma: float = 0.5,
-                              output_root='datacet/result/gamma_correction'):
+                              output_root='datacet/result/lab1/gamma_correction'):
 
     img_bgr, img_rgb, _ = load_image(image_path)
     out_dir = prepare_out_dir(image_path, output_root)

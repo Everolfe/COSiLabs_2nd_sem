@@ -10,7 +10,7 @@ from utils import (
 
 
 
-def remove_background(image_path, output_root='datacet/result/remove_background'):
+def remove_background(image_path, output_root='datacet/result/lab1/remove_background'):
     """Полный пайплайн удаления фона по «синему» признаку."""
 
     img_bgr, img_rgb, gray_cv = load_image(image_path)

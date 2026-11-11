@@ -81,7 +81,7 @@ def sobel_cv(gray: np.ndarray) -> np.ndarray:
 
 # ---------- Пайплайн ----------
 
-def sobel_pipeline(image_path, output_root='datacet/result/sobel'):
+def sobel_pipeline(image_path, output_root='datacet/result/lab1/sobel'):
     """Полный пайплайн: своя vs cv2.Sobel, границы + сравнения + отличия."""
 
     img_bgr, img_rgb, gray = load_image(image_path)

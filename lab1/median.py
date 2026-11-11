@@ -78,7 +78,7 @@ def add_impulse_noise(image: np.ndarray, p: float = 0.05,
 def median_pipeline(image_path,
                     ksize: int = 3,
                     noise_p: float = 0.05,
-                    output_root='datacet/result/median'):
+                    output_root='datacet/result/lab1/median'):
     """Полный пайплайн медианного фильтра с шумовой демонстрацией."""
 
     img_bgr, img_rgb, gray = load_image(image_path)
